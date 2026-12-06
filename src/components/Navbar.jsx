@@ -1,0 +1,16 @@
+import { NavLink } from 'react-router-dom'
+import './Navbar.css'
+
+const Navbar = () => {
+  return (
+    <nav className="navbar">
+      <NavLink to="/">Inicio</NavLink>
+      <NavLink to="/nosotros">Nosotros</NavLink>
+      <NavLink to="/programas">Programas</NavLink>
+      <NavLink to="/admisiones">Admisiones</NavLink>
+      <NavLink to="/contacto">Contacto</NavLink>
+    </nav>
+  )
+}
+
+export default Navbar

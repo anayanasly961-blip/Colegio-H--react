@@ -1,0 +1,23 @@
+.header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 40px;
+    background: #143d7a;
+    color: white;
+}
+
+.header img {
+    width: 50px;
+}
+
+.header h1 {
+    font-size: 22px;
+    margin: 0;
+}
+
+.header p {
+    color: #ffc928;
+    font-size: 13px;
+    margin: 0;
+}

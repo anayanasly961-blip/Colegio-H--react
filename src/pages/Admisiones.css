@@ -1,0 +1,60 @@
+.admisiones {
+  background: #f4f6fa;
+  padding: 25px 30px 35px;
+}
+
+.admisiones .pasos {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 50px;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.admisiones .pasos img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.admisiones h2 {
+  color: #143d7a;
+  font-size: 22px;
+  margin: 0 0 14px;
+}
+
+.admisiones ol {
+  padding-left: 18px;
+  line-height: 2;
+  font-size: 14px;
+  color: #222;
+}
+
+.admisiones table {
+  width: 100%;
+  max-width: 800px;
+  border-collapse: collapse;
+  background: white;
+  border: 1px solid #e1e5ec;
+  font-size: 14px;
+}
+
+.admisiones th,
+.admisiones td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #e1e5ec;
+}
+
+.admisiones td:first-child,
+.admisiones th:first-child {
+  border-right: 1px solid #e1e5ec;
+}
+
+.admisiones th {
+  background: #143d7a;
+  color: white;
+  font-size: 13px;
+}
+

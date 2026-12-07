@@ -1,0 +1,52 @@
+.home {
+    padding: 30px;
+    background-color: #D9D9D9;
+}
+
+.historia {
+    position: relative;
+}
+
+.historia img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.histo-texto {
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+    color: white;
+    text-shadow: 0 1px 4px black;
+}
+
+.home .histo-texto h2 {
+    color: white;
+}
+
+.histo-texto .boton {
+    display: inline-block;
+    background: #ffc928;
+    color: #143d7a;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    text-shadow: none;
+    font-weight: bold;
+}
+
+.motivos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.motivos article {
+    background: white;
+    padding: 15px;
+    border-top: 3px solid #ffc928;
+    border-radius: 8px;
+}
